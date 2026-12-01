@@ -12,3 +12,13 @@ Tool Used:
 Microsoft Excel.
 Outcome:
 Created a simple Excel dashboard to analyze retail sales and present key business insights.
+Power BI Dashboard Overview:
+This project analyses retail store sales data using Microsoft Power BI to understand sales performance and customer behavior.
+Tools Used;
+Power BI, Power Query and DAX.
+Dashboard pages:
+Executive Summary, Customer & product performance, Sales & payment analysis and Insight & recommendations.
+Key Features:
+KPI Cards, Interactive charts, Slicers, Sales analysis & Business insights.
+Objective:
+To analyze sales data and gain meaningful business insights through an interactive Power BI dashboard. 
